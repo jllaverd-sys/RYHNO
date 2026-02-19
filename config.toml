@@ -1,0 +1,7 @@
+project_id = "vwpdmjmznyhggncwybcl"
+
+[functions.send-contact-email]
+verify_jwt = false
+
+[functions.send-onboarding-email]
+verify_jwt = false
